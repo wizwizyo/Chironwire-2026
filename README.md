@@ -54,9 +54,16 @@ https://github.com/VoronDesign/Voron-Switchwire/blob/master/Manuals/Assembly_Man
 For the wiring, if you're using the same control board as I am, you can follow the wiring example shown below.
 
 
+//////Stealthburner ////
 
+[https://github.com/VoronDesign/Voron-Stealthburner/blob/main/STLs/Stealthburner/[c]_stealthburner_LED_diffuser.stlz](https://github.com/VoronDesign/Voron-Stealthburner/tree/main)
 
+<img width="1120" height="738" alt="Screenshot 2026-11-29 122518" src="https://github.com/user-attachments/assets/678ec388-779c-46fa-ae31-c1d35e3936c4" />
+<img width="761" height="661" alt="Screenshot 2026-11-29 122533" src="https://github.com/user-attachments/assets/83522d52-f358-4f9d-88b4-c26be4205cfb" />
 
+///// EBB SB 2209 installation /////
+
+https://github.com/bigtreetech/EBB/blob/master/EBB%20SB2240_2209%20CAN/Build%20Guide/EBB%20SB2240%202209%20CAN%20V1.0%20build%20guide_20240219.pdf
 
 
 Thanks for credit and edit from
