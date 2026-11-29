@@ -73,6 +73,8 @@ https://klipperscreen.readthedocs.io/en/latest/#sponsors
 
 <img width="1155" height="722" alt="Screenshot 2026-11-29 124342" src="https://github.com/user-attachments/assets/94262ebf-569a-4a44-818d-d823bb99b30a" />
 
+<img width="513" height="670" alt="Screenshot 2026-11-29 124841" src="https://github.com/user-attachments/assets/3ad58c0d-6bc4-4006-aa84-3a510bfc5ea3" />
+
 Thanks for credit and edit from
 
 - https://github.com/Jamiever6/ChironWire/tree/main
