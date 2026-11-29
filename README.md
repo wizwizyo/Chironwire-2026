@@ -69,6 +69,10 @@ https://github.com/bigtreetech/EBB/blob/master/EBB%20SB2240_2209%20CAN/Build%20G
 
 https://klipperscreen.readthedocs.io/en/latest/#sponsors
 
+/// My Btt optopus v1.1 pin setup ///
+
+<img width="1155" height="722" alt="Screenshot 2026-11-29 124342" src="https://github.com/user-attachments/assets/94262ebf-569a-4a44-818d-d823bb99b30a" />
+
 Thanks for credit and edit from
 
 - https://github.com/Jamiever6/ChironWire/tree/main
