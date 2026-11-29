@@ -65,6 +65,9 @@ For the wiring, if you're using the same control board as I am, you can follow t
 
 https://github.com/bigtreetech/EBB/blob/master/EBB%20SB2240_2209%20CAN/Build%20Guide/EBB%20SB2240%202209%20CAN%20V1.0%20build%20guide_20240219.pdf
 
+//// Klipper Screen //////
+
+https://klipperscreen.readthedocs.io/en/latest/#sponsors
 
 Thanks for credit and edit from
 
