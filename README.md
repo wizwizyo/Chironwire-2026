@@ -50,6 +50,7 @@ https://github.com/VoronDesign/Voron-Switchwire/blob/master/Manuals/Assembly_Man
 
 <img width="671" height="948" alt="5e9dcb9d-3fec-4d9b-b8f9-6c0ed09c6b4d" src="https://github.com/user-attachments/assets/7d09b374-eebb-41ca-bb36-b29d0393471a" />
 
+<img width="1536" height="2048" alt="415e1429-df3d-4de9-b54e-7d87bf62ea07" src="https://github.com/user-attachments/assets/9619f1f5-db9a-425e-969e-32bfe6b6384d" />
 
 For the wiring, if you're using the same control board as I am, you can follow the wiring example shown below.
 
